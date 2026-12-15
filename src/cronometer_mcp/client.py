@@ -715,7 +715,7 @@ class CronometerClient:
         return {"food_id": food_id, "measure_id": None}
 
     def get_recent_foods(self) -> list[dict]:
-        """Recently logged foods with how often each was logged.
+        """Recently logged foods with how often and when each was last logged.
 
         Uses: POST /api/v2/get_recent_foods
         """
@@ -728,6 +728,7 @@ class CronometerClient:
                     "food_id": food.get("id"),
                     "name": food.get("name"),
                     "times_logged": row.get("count"),
+                    "last_logged": (row.get("serving") or {}).get("day"),
                     "default_measure_id": food.get("defaultMeasureId"),
                     "is_recipe": bool(food.get("meal")),
                 }

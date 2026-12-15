@@ -674,7 +674,8 @@ _READ = {
 
 @mcp.tool(annotations=_READ)
 def get_recent_foods() -> str:
-    """Recently logged foods with how often each was logged.
+    """Recently logged foods with how often each was logged and the day
+    (last_logged, YYYY-MM-DD) of the most recent entry.
 
     The fastest route for "log my usual": find the food here, then
     add_food_entry. Recipes are flagged so a whole batch is not logged as one

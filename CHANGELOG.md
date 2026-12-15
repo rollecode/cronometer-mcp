@@ -1,3 +1,7 @@
+### 1.13.0: 2026-12-15
+
+* Add last logged day to recent foods
+
 ### 1.12.0: 2026-11-22
 
 * Add compact detail level to get_food_log
