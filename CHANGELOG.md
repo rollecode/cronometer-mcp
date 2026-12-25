@@ -1,3 +1,9 @@
+### 1.13.1: 2026-12-25
+
+* Show where access goes on login page
+* Block other sites from framing login page
+* Hide server paths from error replies
+
 ### 1.13.0: 2026-12-15
 
 * Add last logged day to recent foods
